@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c5g5kqbhqah4w"]
+
+[ext_resource type="PackedScene" uid="uid://ci77a1r11hpie" path="res://assests/AbandonedHouse/GLB/casa_abandonada.glb" id="1_d7po0"]
+
+[node name="house" type="StaticBody3D" unique_id=132023587]
+
+[node name="casa_abandonada" parent="." unique_id=1361916768 instance=ExtResource("1_d7po0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8784889, 0, 1.0564895)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="casa_abandonada" unique_id=1926725793]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1996053606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8784889, 0, 1.0564895)

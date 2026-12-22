@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c1g0vhxk4q62k"
+
+[deps]
+
+files=["res://assests/Blocky-Characters-FREE-Sample-8/characters.name.translation", "res://assests/Blocky-Characters-FREE-Sample-8/characters.triangles.translation", "res://assests/Blocky-Characters-FREE-Sample-8/characters.height.translation"]
+
+source_file="res://assests/Blocky-Characters-FREE-Sample-8/characters.csv"
+dest_files=["res://assests/Blocky-Characters-FREE-Sample-8/characters.name.translation", "res://assests/Blocky-Characters-FREE-Sample-8/characters.triangles.translation", "res://assests/Blocky-Characters-FREE-Sample-8/characters.height.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

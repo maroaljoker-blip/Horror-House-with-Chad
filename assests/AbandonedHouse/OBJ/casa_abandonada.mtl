@@ -1,0 +1,194 @@
+# Blender 5.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl Casa_Alvenaria
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_alvenaria_textura.png
+map_Ns casa_alvenaria_rugosidade.png
+map_refl casa_alvenaria_metal.png
+map_Bump -bm 1.000000 casa_alvenaria_normal.png
+
+newmtl Casa_Entulho
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_entulho_textura.png
+map_Ns casa_entulho_rugosidade.png
+map_refl casa_entulho_metal.png
+map_Bump -bm 1.000000 casa_entulho_normal.png
+
+newmtl Casa_Estrutura
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_estrutura_textura.png
+map_Ns casa_estrutura_rugosidade.png
+map_refl casa_estrutura_metal.png
+map_Bump -bm 1.000000 casa_estrutura_normal.png
+
+newmtl Casa_Fachada
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_fachada_textura.png
+map_Ns casa_fachada_rugosidade.png
+map_refl casa_fachada_metal.png
+map_Bump -bm 1.000000 casa_fachada_normal.png
+
+newmtl Casa_Fundos
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_fundos_textura.png
+map_Ns casa_fundos_rugosidade.png
+map_refl casa_fundos_metal.png
+map_Bump -bm 1.000000 casa_fundos_normal.png
+
+newmtl Casa_Interior
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_interior_textura.png
+map_Ns casa_interior_rugosidade.png
+map_refl casa_interior_metal.png
+map_Bump -bm 1.000000 casa_interior_normal.png
+
+newmtl Casa_Janelas
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_janelas_textura.png
+map_Ns casa_janelas_rugosidade.png
+map_refl casa_janelas_metal.png
+map_Bump -bm 1.000000 casa_janelas_normal.png
+
+newmtl Casa_LadoEsquerdo
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_lado_esquerdo_textura.png
+map_Ns casa_lado_esquerdo_rugosidade.png
+map_refl casa_lado_esquerdo_metal.png
+map_Bump -bm 1.000000 casa_lado_esquerdo_normal.png
+
+newmtl Casa_Objetos
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_objetos_textura.png
+map_Ns casa_objetos_rugosidade.png
+map_refl casa_objetos_metal.png
+map_Bump -bm 1.000000 casa_objetos_normal.png
+
+newmtl Casa_RebocoFrente
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_reboco_frente_textura.png
+map_Ns casa_reboco_frente_rugosidade.png
+map_refl casa_reboco_frente_metal.png
+map_Bump -bm 1.000000 casa_reboco_frente_normal.png
+
+newmtl Casa_RebocoLado
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_reboco_lado_textura.png
+map_Ns casa_reboco_lado_rugosidade.png
+map_refl casa_reboco_lado_metal.png
+map_Bump -bm 1.000000 casa_reboco_lado_normal.png
+
+newmtl Casa_Telhado
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_telhado_textura.png
+map_Ns casa_telhado_rugosidade.png
+map_refl casa_telhado_metal.png
+map_Bump -bm 1.000000 casa_telhado_normal.png
+
+newmtl Casa_TelhadoFundos
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_telhado_fundos_textura.png
+map_Ns casa_telhado_fundos_rugosidade.png
+map_refl casa_telhado_fundos_metal.png
+map_Bump -bm 1.000000 casa_telhado_fundos_normal.png
+
+newmtl Casa_Terreno
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_terreno_textura.png
+map_Ns casa_terreno_rugosidade.png
+map_refl casa_terreno_metal.png
+map_Bump -bm 1.000000 casa_terreno_normal.png
+
+newmtl Casa_Varanda
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd casa_varanda_textura.png
+map_Ns casa_varanda_rugosidade.png
+map_refl casa_varanda_metal.png
+map_Bump -bm 1.000000 casa_varanda_normal.png
+
+newmtl Casa_Vegetacao
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 2
+map_Kd casa_vegetacao_textura.png
+map_d casa_vegetacao_textura.png
+map_Ns casa_vegetacao_rugosidade.png
+map_refl casa_vegetacao_metal.png
+map_Bump -bm 1.000000 casa_vegetacao_normal.png
