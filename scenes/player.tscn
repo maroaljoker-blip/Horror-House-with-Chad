@@ -20,3 +20,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8006625, 0.40695882)
 
 [node name="Camera3D" type="Camera3D" parent="head" unique_id=2009877156]
 transform = Transform3D(-0.9999972, 0, 0.002374433, 0, 1, 0, -0.002374433, 0, -0.9999972, 0, 0, 0)
+
+[node name="flashlight" type="SpotLight3D" parent="head/Camera3D" unique_id=751629225]
+transform = Transform3D(0.9968369, 0, 0.07947489, 0, 1, 0, -0.07947489, 0, 0.9968369, -0.30167136, -0.20017964, 0.0007162988)
+light_energy = 2.0
+shadow_enabled = true
+spot_range = 15.0
+spot_angle = 40.02

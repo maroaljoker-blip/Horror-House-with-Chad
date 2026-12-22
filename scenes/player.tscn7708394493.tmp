@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ydi76ip55dob"]
+
+[ext_resource type="Script" uid="uid://p8sqd1gvtxni" path="res://scenes/player.gd" id="1_g2els"]
+[ext_resource type="PackedScene" uid="uid://dsakml05mcsih" path="res://assests/Blocky-Characters-FREE-Sample-8/GLB/blocky_01_hero.glb" id="2_qhqgy"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_mmylt"]
+
+[node name="player" type="CharacterBody3D" unique_id=371528966]
+script = ExtResource("1_g2els")
+
+[node name="blocky_01_hero" parent="." unique_id=484688032 instance=ExtResource("2_qhqgy")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1889593444]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.008958101, 0.4305029, 0)
+shape = SubResource("CapsuleShape3D_mmylt")
+
+[node name="head" type="Node3D" parent="." unique_id=934937872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8006625, 0.40695882)
+
+[node name="Camera3D" type="Camera3D" parent="head" unique_id=2009877156]
+transform = Transform3D(-0.9999972, 0, 0.002374433, 0, 1, 0, -0.002374433, 0, -0.9999972, 0, 0, 0)
+
+[node name="flashlight" type="SpotLight3D" parent="head/Camera3D" unique_id=751629225]
+transform = Transform3D(0.9968369, 0, 0.07947489, 0, 1, 0, -0.07947489, 0, 0.9968369, -0.30167136, -0.20017964, 0.0007162988)
+light_energy = 2.0
+shadow_enabled = true
+spot_range = 15.0
+spot_angle = 40.02
